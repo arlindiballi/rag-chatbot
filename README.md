@@ -52,13 +52,26 @@ Getestet mit 15 vorher festgelegten Fragen: 5 einfache, 5 schwierige (mehrere Da
 
 | | Runde 1 | Runde 2 (nach Verbesserungen) |
 |---|---|---|
-| Antwort richtig | 10 von 15 | **13 von 15** |
+| Antwort richtig | 10 von 15 | **13 von 15**¹ |
+| Antwort teilweise richtig | 5 | 2 |
+| Antwort falsch | 0 | 0 |
 | Quelle richtig | 11 von 15 | **15 von 15** |
 | Fallen bestanden | 5 von 5 | **5 von 5** |
 
-**Was die Verbesserung gebracht hat:** mehr Suchtreffer (4 → 8) und ein überarbeiteter Prompt („vollständig, aber knapp“ statt „2–5 Sätze“; nur tatsächlich genutzte Quellen nennen).
+¹ In Runde 2 wurden Frage 9 und die Folgefrage 10 versehentlich in einer Nachricht gestellt. Frage 10 wurde inhaltlich richtig beantwortet, das Verstehen einer echten Folgefrage aber nicht geprüft. Ohne sie: 12 von 14.
 
-**Verbrauch:** Eine Frage am Anfang eines Gesprächs braucht etwa 2.600–2.800 Tokens Eingabe und 200–300 Tokens Ausgabe. Im laufenden Gespräch steigt die Eingabe auf bis zu 12.000 Tokens, weil Gesprächsverlauf und frühere Suchergebnisse mitgeschickt werden.
+**Was geändert wurde (eine Änderung nach der anderen):**
+
+| Stellschraube | Runde 1 | Runde 2 |
+|---|---|---|
+| Chunking | 600 Zeichen, 100 Überlappung, Markdown-Splitter | **unverändert** |
+| Treffer pro Suche | 4 | **8** |
+| System-Prompt | Version 1 („2 bis 5 Sätze“) | **Version 2**: „vollständig, aber knapp“, nur tatsächlich genutzte Quellen nennen, bei Überblicksfragen mehrmals suchen |
+| Unterlagen | – | unverändert (Überblicksabschnitte vorgeschlagen, bewusst nicht umgesetzt) |
+
+Die Regel „mehrmals suchen“ hat keine Wirkung gezeigt, der Agent sucht weiterhin meist nur einmal (siehe Grenzen).
+
+**Verbrauch:** Eine Frage am Anfang eines Gesprächs braucht etwa 2.600–2.800 Tokens Eingabe und 180–280 Tokens Ausgabe. Im laufenden Gespräch steigt die Eingabe auf bis zu 12.000 Tokens, weil Gesprächsverlauf und frühere Suchergebnisse mitgeschickt werden.
 
 Alle Fragen, Antworten und Bewertungen stehen in [TESTS.md](TESTS.md).
 
