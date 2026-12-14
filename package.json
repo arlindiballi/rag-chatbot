@@ -1,0 +1,16 @@
+{
+  "name": "rag-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RAG-Chatbot für die (erfundene) Dachdeckerei Beispiel GmbH, gebaut mit n8n",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "PATH=/opt/homebrew/opt/node@24/bin:$PATH N8N_RESTRICT_FILE_ACCESS_TO=\"$(pwd)/daten\" n8n start",
+    "demo": "python3 -m http.server 8080 --bind 127.0.0.1 --directory demo"
+  },
+  "dependencies": {
+    "n8n": "2.50.9"
+  }
+}

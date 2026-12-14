@@ -1,0 +1,26 @@
+# --- Geheimnisse: NIE ins Repo ---
+# .env enthält API-Keys (z. B. OpenAI) und andere Zugangsdaten
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+credentials*.json
+
+# Lokale n8n-Daten (falls n8n je hier im Projektordner speichert:
+# enthält Datenbank und verschlüsselte Zugangsdaten)
+.n8n/
+
+# --- Installierte Programme (holt man sich mit "npm install") ---
+node_modules/
+
+# --- Logs und Müll ---
+*.log
+npm-debug.log*
+.DS_Store
+
+# Persönlich, nicht ins öffentliche Repo
+Plan RAG-Chatbot*.pdf
+PRAESENTATION.md
