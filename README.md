@@ -4,10 +4,11 @@ Ein Website-Chatbot, der Kundenfragen **ausschließlich aus den Unterlagen des B
 
 Gebaut als Portfolio-Projekt mit [n8n](https://n8n.io) (Low-Code-Automatisierung) und OpenAI. Der Betrieb, die **„Dachdeckerei Beispiel GmbH“** aus Stuttgart, ist **frei erfunden**, ebenso alle Preise und Kontaktdaten.
 
-<!-- Screenshots hier einfügen, z. B.:
-![Demo-Website mit geöffnetem Chat](docs/demo-chat.png)
-![Chat-Workflow in n8n](docs/n8n-chat-workflow.png)
--->
+![Demo-Website mit geöffnetem Chat-Fenster](docs/demo-chat.png)
+
+| Antwort im Chat | Bereich „Dach-Assistent“ mit Beispielfragen |
+|---|---|
+| ![Chat-Antwort des Dach-Assistenten](docs/chat-antwort.png) | ![Bereich Dach-Assistent mit klickbaren Beispielfragen](docs/dach-assistent-bereich.png) |
 
 ## Das Problem
 
